@@ -37,22 +37,28 @@ const DF1A = () => {
             </p>
 
             <section className="mb-8">
-              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold dark:text-blue-400 transition-colorsfont-bold text-blackfont-bold text-xl mb-2 text-black">Product Description:</h2>
-              <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
-               DF1A is an optical fingerprint door access control system with a time attendance function. DF1A increases door access security by requiring fingerprint authentication. Fingerprint access reader design using optical sensors is more robust and less prone to damage by vandalism. DF1A is ideal for offices, factories or any commercial building that require cost effective and reliable fingerprint access control solutions.
+              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold dark:text-blue-400 transition-colorsfont-bold text-blackfont-bold text-xl mb-2 text-black">
+                Product Description:
+              </h2>
+              <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 ">
+               DF1A is an optical fingerprint door access control system with a time attendance function. DF1A increases door access security by requiring fingerprint authentication. 
+               Fingerprint access reader design using optical sensors is more robust and less prone to damage by vandalism. DF1A is ideal for offices, factories or any commercial 
+               building that require cost effective and reliable fingerprint access control solutions.
               </p>
             </section>
 
 
             {/* Technical Specifications Table */}
             <section>
-              <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Ordering Info:</h2>
+              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold dark:text-blue-400 transition-colorsfont-bold text-blackfont-bold text-xl mb-2 text-black">
+                Ordering Info:
+              </h2>
               <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
                 <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]w-full text-left text-xs border-collapse">
                  
                   <tbody className="divide-y divide-gray-800 p-2.5 font-bold  tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
                     {specs.map((spec, index) => (
-                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-700' : 'bg-gray-800'}>
+                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'bg-gray-00'}>
                         <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">
                           {spec.label}
                         </td>
@@ -125,7 +131,7 @@ const DF1A = () => {
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>

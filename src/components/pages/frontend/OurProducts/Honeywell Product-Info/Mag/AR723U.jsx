@@ -72,7 +72,7 @@ const AR723U = () => {
           
           {/* Left Column: Product Info */}
           <div className="lg:col-span-3">
-            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
+            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
               Designed to be used together with the main card reader as exit reader for anti-passback function.  
             </p>
 
@@ -99,13 +99,13 @@ const AR723U = () => {
               <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Technical Specification:</h2>
               <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
                 <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
-                  <tbody className="divide-y divide-gray-800 p-2.5 font-bold uppercase tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
+                  <tbody className="divide-y divide-gray-800 p-2.5 font-semibold tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
                     {specs.map((spec, index) => (
-                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-700' : 'bg-gray-800'}>
-                        <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'bg-gray-00'}>
+                        <td className="p-3 text-gray-800 border-r border-black dark:text-gray-200 text-[15px] leading-normal">
                           {spec.label}
                         </td>
-                        <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                        <td className="p-3 text-gray-800 border-r border-black dark:text-gray-200 text-[15px] leading-normal">
                           {spec.value}
                         </td>
                       </tr>
@@ -174,7 +174,7 @@ const AR723U = () => {
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] dark:bg-blue-600 px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] dark:hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] dark:bg-blue-600 px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] dark:hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>

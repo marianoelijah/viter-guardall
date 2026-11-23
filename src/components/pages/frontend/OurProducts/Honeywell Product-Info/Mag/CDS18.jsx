@@ -34,7 +34,7 @@ const CDS18 = () => {
           
           {/* Left Column: Product Info */}
           <div className="lg:col-span-3">
-            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
+            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
               A 125Khz proximity card with 1.8mm thickness. 
             </p>
 
@@ -48,17 +48,17 @@ const CDS18 = () => {
 
             {/* Technical Specifications Table */}
             <section>
-              <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Technical Specification:</h2>
+              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold dark:text-blue-400 transition-colorsfont-bold text-blackfont-bold text-xl mb-2 text-black">Technical Specification:</h2>
               <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
                 <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
                  
                   <tbody>
                     {specs.map((spec, index) => (
-                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-500' : 'bg-gray-00'}>
-                        <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">
+                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'bg-gray-00'}>
+                        <td className="p-2 border-r border-black border font-bold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">
                           {spec.label}
                         </td>
-                        <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                        <td className="p-2 border-r border-black border font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                           {spec.value}
                         </td>
                       </tr>
@@ -87,7 +87,7 @@ const CDS18 = () => {
 
           {/* Right Column: Sidebar */}
           <div className="lg:col-span-1 space-y-8">
-              <div className="bg-gray-300 dark:bg-[#1e1e22] p-6 rounded shadow-sm border border-gray-400 dark:border-gray-800 transition-colors duration-300bg-gray-300 p-4 border border-gray-500 mb-6">
+              <div className="bg-gray-300 dark:bg-[#1e1e22] p-6 rounded shadow-sm dark:border-gray-800 transition-colors duration-300bg-gray-300 border border-gray-500 mb-6">
             <h3 className="font-bold text-black dark:text-blue-400 text-xl mb-4 border-b border-black dark:border-gray-700 pb-2 transition-colors">
               More By MAG
             </h3>
@@ -129,7 +129,7 @@ const CDS18 = () => {
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>

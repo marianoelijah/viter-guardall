@@ -26,7 +26,7 @@ const AR331U = () => {
         {/* LEFT CONTENT */}
         <div className="lg:col-span-2 bg-gray-200 p-8 rounded-lg shadow-sm dark:bg-[#1e1e22] border border-gray-400 dark:border-gray-800 transition-colors duration-300">
 
-          <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
+          <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
              With a sleek design and  silverblack color, this contactless door access can read EM or Mifare proximity cards. 
           </p>
 
@@ -59,7 +59,7 @@ const AR331U = () => {
 
           <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
             <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
-              <tbody className="divide-y divide-gray-800 p-2.5 font-bold uppercase tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
+              <tbody className="divide-y divide-gray-800 p-2.5 font-bold tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
 
                 {[
                   ["Model", "AR331HSAR331HT", "AR331HS_MAR331HT_M"],

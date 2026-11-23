@@ -34,7 +34,7 @@ const FR330 = () => {
 
       <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
         {/* Main Content Area */}
-        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg my-10 p-8 md:p-12 lg:w-3/4">
+        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg p-8 md:p-12 lg:w-3/4">
           <p className="text-[17px] leading-relaxed mb-6">
            A premium face recognition reader with full HD display for clearer viewing.
           </p>
@@ -66,7 +66,7 @@ const FR330 = () => {
             <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
               <tbody className="divide-y divide-gray-800 p-2.5 font-bold tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      User ID/ Face Capacity
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -74,7 +74,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Fingerprint Capacity
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -82,7 +82,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Event Record Capacity
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -90,7 +90,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Access Mode
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -98,7 +98,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                    Face Recognition Mode
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -106,7 +106,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Validation Display
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -114,7 +114,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Real Time Face Detection
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -122,7 +122,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Intelligent Function
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -130,7 +130,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Facial Scanning Range
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -138,7 +138,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Dual Camera
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -146,7 +146,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Dual Light
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -154,7 +154,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Display Screen
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -162,7 +162,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Mask Detection
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -170,7 +170,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Operating System
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -178,7 +178,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     False Rejection Rate (FRR)
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -186,7 +186,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      False Approval Rate (FAR)
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -194,7 +194,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Relay Output
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -202,7 +202,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Relay Input
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -210,7 +210,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      USB
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -218,7 +218,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Push Button Input
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -226,7 +226,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Communication Interface
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -234,7 +234,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     External Wiegand Port
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -242,7 +242,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Power Supply
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -250,7 +250,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                    Working Temperature
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -258,7 +258,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Casing
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -266,7 +266,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     Dimension (L x W x H)
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
@@ -274,7 +274,7 @@ const FR330 = () => {
                   </td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <td className="p-2 border-r border-black font-bold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Operating Environment
                   </td>
                   <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">

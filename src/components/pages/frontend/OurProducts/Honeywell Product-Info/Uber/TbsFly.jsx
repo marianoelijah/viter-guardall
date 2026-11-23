@@ -22,7 +22,7 @@ const TbsFly = () => {
       
       <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
         {/* Main Content Area*/}
-         <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg my-10 p-8 md:p-12">
+         <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg p-8 md:p-12">
             <p className="mb-4 text-[17px]">
               A touchless hand scanner that captures fingerprints quickly and effectively.
             </p>

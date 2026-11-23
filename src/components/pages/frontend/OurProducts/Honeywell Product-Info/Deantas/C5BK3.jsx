@@ -5,7 +5,6 @@ import { NavLink } from 'react-router-dom';
 import SocialShare from '../../Reusable/SocialShare';
 
 
-
 // Shared Layout Component to maintain design consistency across all products
 const ProductLayout = ({ title }) => {
   return (

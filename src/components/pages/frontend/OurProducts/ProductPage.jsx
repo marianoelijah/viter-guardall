@@ -41,7 +41,7 @@ const ProductPage = () => {
              Our Products
           </h1>
           <p className="text-xl md:text-2xl font-semibold text-[#ff5f31] hover:text-black dark:hover:text-white mb-4 md:mb-6 tracking-tight transition-colors">
-             With our 40-year expertise in the industry, Guard-All has partnered with the best security product manufacturers <br/>
+             With our 40-year expertise in the industry, Guard-All has partnered with the best security product manufacturers
              to be their “Exclusive” or “Authorized” distributors.
           </p>
         </div>
@@ -57,12 +57,12 @@ const ProductPage = () => {
                   alt={cat.title}
                   className="w-full h-full object-cover dark:mix-blend-normal mix-blend-multiply transition-transform duration-500 group-hover:scale-110"
                   onError={(e) => { 
-                    e.target.src = "https://via.placeholder.com/600x400?text=Image+Not+Found"; 
+                    e.target.src = "https://via.placeholder.com/600x400?text=Image+Not+Found";
                   }}
                />
               </div>
 
-              <h3 className="text-3xl md:text-3xl border-b font-bold text-[#1e3a8a] dark:text-blue-400 mb-4 transition-colors">
+              <h3 className="text-3xl md:text-3xl border-b border-b-orange font-bold text-[#1e3a8a] dark:text-blue-400 mb-4 transition-colors">
                 {cat.title}
               </h3>
 

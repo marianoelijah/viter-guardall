@@ -22,7 +22,7 @@ const Air22 = () => {
       
       <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
         {/* Main Content */}
-        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg my-10 p-8 md:p-12">
+        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg p-8 md:p-12">
             <p className="text-[17px] leading-relaxed mb-6">
               A touchless biometric scanner with 3D finger‑scanning. It also supports Power‑over‑Ethernet.
             </p>
@@ -166,11 +166,11 @@ const Air22 = () => {
                   <td className="border border-r border-black  p-2"></td>
                 </tr> 
                 <tr>
-                  <td className="p-2 border-r border-black  text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">LAN</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">LAN</td>
                   <td className="border border-r border-black  p-2">Yes</td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">WIFI</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">WIFI</td>
                   <td className="border border-r border-black  p-2">Optional, accessory or license needed</td>
                 </tr> 
 
@@ -183,42 +183,42 @@ const Air22 = () => {
                   <td className="border border-r border-black  p-2"></td>
                 </tr> 
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">RS-232 and RS-485</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">RS-232 and RS-485</td>
                   <td className="border border-r border-black  p-2">Yes</td>
                 </tr> 
                  <tr>
-                  <td className="p-2 border-r border-black  text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Wiegand Out</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Wiegand Out</td>
                   <td className="border border-r border-black  p-2">Yes</td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black  text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Relay</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Relay</td>
                   <td className="border border-r border-black  p-2">
                     Extendable by license. Figure indicatessingle fingerprints, iris pairs or hands
                   </td>
                 </tr> 
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">GPIN/GPOUT</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">GPIN/GPOUT</td>
                   <td className="border border-r border-black  p-2">2/2</td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">SECURITY</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">SECURITY</td>
                   <td className="border border-r border-black  p-2"></td>
                 </tr> 
                 
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Liveness Detections</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Liveness Detections</td>
                   <td className="border border-r border-black  p-2">Optional, accessory or license needed</td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Multi-Level Data Encryption</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Multi-Level Data Encryption</td>
                   <td className="border border-r border-black  p-2">Yes</td>
                 </tr> 
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Template on Card</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Template on Card</td>
                   <td className="border border-r border-black  p-2">Optional, accessory or license needed</td>
                 </tr> 
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Anti-Tampering</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Anti-Tampering</td>
                   <td className="border border-r border-black  p-2">Yes</td>
                 </tr> 
 
@@ -227,19 +227,19 @@ const Air22 = () => {
                   <td className="border border-r border-black  p-2"></td>
                 </tr> 
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Input supply voltage DC</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Input supply voltage DC</td>
                   <td className="border border-r border-black  p-2">12‑24</td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Max. power rating in W</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Max. power rating in W</td>
                   <td className="border border-r border-black  p-2">11</td>
                 </tr> 
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Power over Ethernet</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Power over Ethernet</td>
                   <td className="border border-r border-black  p-2">PoE+</td>
                 </tr>
                 <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Operating temperature in °C 6</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Operating temperature in °C 6</td>
                   <td className="border border-r border-black  p-2">-20 to 60</td>
                 </tr>
                 <tr>
@@ -247,19 +247,19 @@ const Air22 = () => {
                   <td className="border border-r border-black  p-2"></td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Wall mount WM Box</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Wall mount WM Box</td>
                   <td className="border border-r border-black  p-2">Yes</td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Wall mount WM Box</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Wall mount WM Box</td>
                   <td className="border border-r border-black  p-2">IP 54</td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Flush mount</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Flush mount</td>
                   <td className="border border-r border-black  p-2">Yes</td>
                 </tr>
                  <tr>
-                  <td className="p-2 border-r border-black text-[17px] text-gray-800 dark:text-gray-200 leading-normal font-bold">Outdoor protection kit</td>
+                  <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Outdoor protection kit</td>
                   <td className="border border-r border-black  p-2">Required if not sheltered</td>
                 </tr>
 
@@ -292,7 +292,7 @@ const Air22 = () => {
              {/* Sidebar */}
                   <aside className="lg:w-2/4 space-y-6">
                      <div className="bg-gray-300 dark:bg-[#1e1e22] p-6 rounded shadow-sm border border-gray-400 dark:border-gray-800 transition-colors duration-300">
-                        <h3 className="font-bold text-black dark:text-blue-400 text-xl mb-4 border-b border-black dark:border-gray-700 pb-2 transition-colors">More By UberGard</h3>
+                        <h3 className="font-bold text-black dark:text-blue-400 text-xl mb-4 border-b border-black dark:border-gray-700 pb-2 transition-colors">More By UBERGARD</h3>
                         <ul className="space-y-4 text-gray-700 dark:text-gray-300">
                 <NavLink to="/our-products/onity/directkey-with-serene" className='block'>
                   <li className='cursor-pointer hover:text-[#ff5f31] transition-colors'>Onity DirectKey with Serene</li>

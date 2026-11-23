@@ -28,7 +28,7 @@ const FR300 = () => {
 
       <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
         {/* Main Content Area */}
-        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg my-10 p-8 md:p-12 lg:w-3/4">
+        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg p-8 md:p-12 lg:w-3/4">
           <p className="text-[17px] leading-relaxed mb-6">
          A mid-level face recognition reader suitable for door access and pedestrian access.
           </p>

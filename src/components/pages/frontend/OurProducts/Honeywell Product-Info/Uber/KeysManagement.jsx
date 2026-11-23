@@ -60,92 +60,96 @@ const KeysManagement = () => {
         </h1>
       </header>
 
-      <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
+      
+        
         {/* Main Content Area */}
         <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg my-10 p-8 md:p-12">
-          <p className="text-[17px] leading-relaxed mb-6">
-             A key management system that protects the keys and tracks them to ensure it is properly returned.
-          </p>
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-12">
 
-          <section className="mb-8">
-            <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl text-black dark:text-blue-400 mb-2 transition-colors">Product Description:</h2>
-            <div className="text-[17px] leading-relaxed space-y-4 mb-6">
-              <p>
-               Intelligent Key Lock Application System (iKLAS), is a solution that helps businesses
+            {/* Left Column: Product Info */}
+           <div className="lg:col-span-3">
+            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
+              A key management system that protects the keys and tracks them to ensure it is properly returned.
+            </p>
+
+            <section className="mb-8">
+              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl text-black dark:text-blue-400 mb-2 transition-colors">Product Description:</h2>
+              <p className="text-[17px] text-gray-800 dark:text-gray-300 leading-relaxed whitespace-pre-line">
+                Intelligent Key Lock Application System (iKLAS), is a solution that helps businesses
                manage and monitor keys within their organizations.  It offers extensive key management 
                capabilities, accommodating storage capacities of 12 to 252 keys within a single AIO 
                (All-in-One) cabinet. Access is securely controlled, allowing only authorized individuals 
                to use keys through card access or biometric authentication.
               </p>
-              <p>
-              Available sizes: 24 / 48 / 66 / 96 / 132 / 192 / 252 key slots
+              <p className="text-[17px] text-gray-800 dark:text-gray-300 leading-relaxed whitespace-pre-line">
+                 Available sizes: 24 / 48 / 66 / 96 / 132 / 192 / 252 key slots
               </p>
-            </div>
 
-            <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl text-black dark:text-blue-400 mb-2 transition-colors">Product Features:</h2>
-            <ul className="list-disc ml-5 text-[17px] space-y-1">
+               <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border mt-5 border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl mb-3 text-black dark:text-blue-400 transition-colors">Product Features:</h2>
+            <ul className="list-disc pl-6 text-gray-800 dark:text-gray-300 text-[17px] space-y-1 mb-8">
               {productFeatures.map((feature, index) => (
                 <li key={index}>{feature}</li>
               ))}
             </ul>
-          </section>
-
-           {/* Technical Specifications Table */}
-        <section>
-          <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl text-black dark:text-blue-400 mb-2 transition-colors">Technical Specification:</h2>
-            <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
-              <table className="w-full border-collapse border border-gray-500 text-[11px]">
-                <thead className="divide-y divide-gray-800 p-2.5 font-bold  tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
-                  <tr>
-                    <th className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
-                       iKLAS EKMS Model
-                    </th>
-                    <th className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
-                        Number of Keys
-                    </th>
-                    <th className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
-                        Width
-                    </th>
-                    <th className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
-                        Height
-                    </th>
-                    <th className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
-                        Depth
-                    </th>
-                    <th className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
-                        Weight
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {techSpecs.map((spec, index) => (
-                    <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'bg-gray-00'}>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">{spec.ekms}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">{spec.keys}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">{spec.width}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">{spec.height}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">{spec.depth}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">{spec.weight}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
             </section>
 
-        {/* Tags */}
-           <div className="mt-8 flex gap-3 mb-5 p-4 rounded">
-            <p className="text-white border bg-[#ff5f31] px-2 py-1">UBERGARD</p>
-            <p className="text-white border bg-[#ff5f31] px-2 py-1">Access Control System</p>
-           </div> 
+            {/* Technical Specifications Table */}
+            <section>
+              <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Technical Specification:</h2>
+              <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
+                <table className="w-full border border-gray-500 text-gray-600 divine-x border-r text-[17px]">
+                  
+                  <tbody className="divide-y divide-gray-800 p-2.5 font-bold tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
+                    {techSpecs.map((spec, index) => (
+                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'bg-gray-00'}>
+                        <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                          {spec.ekms}
+                        </td>
+                        <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                          {spec.keys}
+                        </td>
+                        <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                          {spec.width}
+                        </td>
+                        <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                          {spec.height}
+                        </td>
+                       <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                          {spec.depth}
+                        </td>
+                        <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
+                          {spec.weight}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
 
-          {/* Share Section */}
+
+            {/* Tags & Social */}
+           <div className="flex flex-wrap gap-3 mb-8 mt-10">
+              <span className="bg-[#ff5f31] text-white px-2 py-1 rounded">
+                UBERGARD
+              </span>
+              
+              <span className="bg-[#ff5f31] text-white px-2 py-1 rounded">
+                Access Control System
+              </span>
+            </div>
+
+            {/* SHARE SECTION */}
             <SocialShare title="Check out this product!" />
-        </main>
 
-        {/* Sidebar */}
-        <aside className="lg:w-1/4 space-y-6">
-         <div className="bg-gray-300 dark:bg-[#1e1e22] p-6 rounded shadow-sm border border-gray-400 dark:border-gray-800 transition-colors duration-300">
+          
+          
+          </div>
+        
+
+         {/* Right Column: Sidebar */}
+        <div className="lg:col-span-1 space-y-8">
+         <div className="bg-gray-300 dark:bg-[#1e1e22] px-2 py-3 rounded shadow-sm border border-gray-400 dark:border-gray-800 transition-colors duration-300">
             <h3 className="font-bold text-black dark:text-blue-400 text-xl mb-4 border-b border-black dark:border-gray-700 pb-2 transition-colors">More By UBERGARD</h3>
            <ul className="space-y-4 text-gray-700 dark:text-gray-300">
                 <NavLink to="/our-products/onity/directkey-with-serene" className='block'>
@@ -192,9 +196,11 @@ const KeysManagement = () => {
                 </NavLink>
               </div>
             </div>
+            
+        </div>
 
-        </aside>
-      </div>
+        </div>
+      </main>
     </div>
     <Footer />
     </>

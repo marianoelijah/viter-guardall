@@ -57,15 +57,15 @@ const TB01 = () => {
             <section>
               <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Technical Specification:</h2>
               <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
-                <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]w-full text-left text-xs border-collapse">
+                <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px] text-left text-xs border-collapse">
                   
-                  <tbody className="divide-y divide-gray-800 p-2.5 font-bold  tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
+                  <tbody className="divide-y divide-gray-500 p-2.5 font-bold  tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
                     {specs.map((spec, index) => (
-                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-700' : 'bg-gray-800'}>
-                        <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-200 dark:text-gray-200 leading-normal">
+                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'bg-gray-00'}>
+                        <td className="p-2 border-r border-black font-bold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">
                           {spec.label}
                         </td>
-                        <td className="p-2 border-r border-black font-semibold text-[17px]  text-gray-100 dark:text-gray-200 leading-normal">
+                        <td className="p-2 border-r border-black font-semibold text-[17px]  text-gray-800 dark:text-gray-200 leading-normal">
                           {spec.value}
                         </td>
                       </tr>
@@ -134,7 +134,7 @@ const TB01 = () => {
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>

@@ -73,7 +73,7 @@ const AR401RO16 = () => {
                 <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
                   <tbody className="divide-y divide-gray-800 p-2.5 font-bold uppercase tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
                     {specs.map((spec, index) => (
-                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-700' : 'dark:bg-gray-800'}>
+                      <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'dark:bg-gray-800'}>
                         <td className="p-3 text-gray-800 dark:text-gray-200 text-[15px] leading-normal">
                           {spec.label}
                         </td>
@@ -146,7 +146,7 @@ const AR401RO16 = () => {
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] dark:bg-blue-600 px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] dark:hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] dark:bg-blue-600 px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] dark:hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>

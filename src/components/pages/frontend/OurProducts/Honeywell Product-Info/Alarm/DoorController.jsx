@@ -38,9 +38,9 @@ const DoorController = () => {
       </header>
 
       
-      <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
+      <div className="max-w-5xl mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
         {/* Main Content Container */}
-        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg my-10 p-8 md:p-12">
+        <main className="max-w-6xl mx-auto bg-gray-200 dark:bg-[#1e1e22] border border-transparent dark:border-gray-800 transition-colors shadow-lg p-8 md:p-12">
             <p className="text-[17px] leading-relaxed space-y-4 mb-6">
                This device supports two card readers with four relay outputs and four programmable inputs. 
             </p>
@@ -75,10 +75,10 @@ const DoorController = () => {
                   <tbody>
                     {specs.map((spec, index) => (
                       <tr key={index} className={index % 2 === 0 ? 'bg-gray-00' : 'bg-gray-00'}>
-                        <td className="p-2 border-r border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">
+                        <td className="p-2 border-r border border-black font-semibold text-[17px] uppercase text-gray-800 dark:text-gray-200 leading-normal">
                           {spec.label}
                         </td>
-                        <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                        <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                           {spec.value}
                         </td>
                        

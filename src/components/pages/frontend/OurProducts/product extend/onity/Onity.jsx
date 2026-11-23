@@ -67,7 +67,7 @@ const Onity = () => {
     <div className="bg-[#e9eff6] dark:bg-[#121214] min-h-screen py-16 px-6 lg:px-12 font-figtree transition-colors duration-300">
       <div className="max-w-7xl mx-auto">
         <header className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl lg:text-5xl text-[#0d3874] dark:text-blue-400 mb-6 tracking-tight font-bold transition-colors">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl text-[#0d3874] dark:text-blue-400 mb-6 tracking-tight font-bold transition-colors">
             {products.length > 0 ? products[0].category_name : "Hotel Security"} – Onity
           </h2>
           <div className="h-1 w-24 bg-[#2257a0] dark:bg-blue-400 mx-auto rounded-full opacity-20"></div>

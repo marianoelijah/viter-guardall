@@ -461,6 +461,13 @@ import T16 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/
 import T21 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Deantas/T21";
 import T39 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Deantas/T39";
 import T72 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Deantas/T72";
+import LoopControl from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/LoopControl";
+import OpticalSmoke from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/OpticalSmoke";
+import HeatDetector from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/HeatDetector";
+import HTHD from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/HTHD";
+import CBHCB from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/CBHCB";
+import Manual from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/Manual";
+import Sounder from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/Sounder";
 
 
  const ScrollToTop = () => {
@@ -516,6 +523,7 @@ const App = () => {
 
            
           {/* Product Brand Section */}
+          
             {/* Access Control System */}
             <Route path="/products/honeywell" element={<HoneywellPage />} />
             <Route path="/products/hirsch" element={<HirschPage />} />
@@ -935,30 +943,61 @@ const App = () => {
             <Route path="/our-products/paradox/pgm4-expansion-module" element={<PGM4/>} />
             <Route path="/our-products/paradox/rx1-wireless-receiver" element={<RX1/>} />
             <Route path="/our-products/paradox/ps45-supervised-power-supply" element={<PS45/>} />
-            <Route path="/our-products/paradox/ps25-supervised-power-supply" element={<PS25/>} />
-            <Route path="/our-products/paradox/bus2ser-integration-module" element={<BUS2SER/>} />
             <Route path="/our-products/paradox/nv780mr-digital-outdoor-dual-size-view" element={<NV780MR/>} />
             <Route path="/our-products/paradox/dm70-high-security-motion-detector" element={<DM70/>} />
-            <Route path="/our-products/paradox/dm50-dual-element-motion-detector" element={<DM50/>} />
             <Route path="/our-products/paradox/dg467-ceiling-mounted-digital" element={<DG467360/>} />
-            <Route path="/our-products/paradox/dg457-glassbreak-detector" element={<DG457/>} />
-            <Route path="/our-products/paradox/dg85-outdoor-high-security" element={<DG85/>} />
             <Route path="/our-products/paradox/tm70-touch-intuitive-touchscreen" element={<TM70/>} />
+            <Route path="/our-products/paradox/k32lx-hardwired-lcd-keypad" element={<K32LX/>} />
+
+            {/* THE PRODUCT PICTURE OF THIS IS IN THE PRODUCT LIBRARY */}
+            <Route path="/our-products/paradox/dg457-glassbreak-detector" element={<DG457/>} />
+            <Route path="/our-products/paradox/ps25-supervised-power-supply" element={<PS25/>} />
+            <Route path="/our-products/paradox/bus2ser-integration-module" element={<BUS2SER/>} />
+            <Route path="/our-products/paradox/dm50-dual-element-motion-detector" element={<DM50/>} />
+            <Route path="/our-products/paradox/dg85-outdoor-high-security" element={<DG85/>} />
             <Route path="/our-products/paradox/tm50-touch-intuitive-touchscreen" element={<TM50/>} />
             <Route path="/our-products/paradox/k656-touch-sense-lcd-keypad" element={<K656/>} />
             <Route path="/our-products/paradox/k641+-character-blue-lcd-keypad" element={<K641/>} />
             <Route path="/our-products/paradox/k32+-hardwired-led-keypad" element={<K32/>} />
-            <Route path="/our-products/paradox/k32lx-hardwired-lcd-keypad" element={<K32LX/>} />
             <Route path="/our-products/paradox/k10v-hardwired-led-keypad" element={<K10V/>} />
             <Route path="/our-products/paradox/k10h-hardwired-led-keypad" element={<K10H/>} />
+
+            { /* NEWLY ADDED PRODUCTS OF PARADOX */}  
+            <Route path="/our-products/paradox/four-and-eight-loop-control-panels" element={<LoopControl/>} />
+            <Route path="/our-products/paradox/addressable-optical-smoke-detector" element={<OpticalSmoke/>} />
+            <Route path="/our-products/paradox/addressable-heat-detector" element={<HeatDetector/>} />
+            <Route path="/our-products/paradox/addressable-high-temperature-heat-detector" element={<HTHD/>} />
+            <Route path="/our-products/paradox/connection-base-and-high-connection-base" element={<CBHCB/>} />
+            <Route path="/our-products/paradox/addressable-manual-callpoint-with-isolator" element={<Manual/>} />
+            <Route path="/our-products/paradox/addressable-sounder-with-beacon" element={<Sounder/>} />
 
 
             {/* Cass Product Details Route */}
             <Route path="/products/cass" element={<Cass/>} />
 
+              {/* REMOVED ON THE SERVER - NEED TO UPDATES */}
             <Route path="/our-products/cass/gate-barrier" element={<CP020X/>} />
             <Route path="/our-products/cass/token-acceptor" element={<CP555/>} />
             <Route path="/our-products/cass/ticket-scanner" element={<CP505/>} />
+
+              {/* Additional Products of CASS */}
+            {/* <Route path="/our-products/cass/automatic-number-plate-recognition-cp-900a" element={</>} /> */}
+            {/* <Route path="/our-products/cass/automatic-pay-station-cp-2000" element={</>} /> */}
+            {/* <Route path="/our-products/cass/central-controller-cp-135" element={</>} /> */}
+            {/* <Route path="/our-products/cass/entry-station-cp-510" element={</>} /> */}
+            {/* <Route path="/our-products/cass/exit-station-cp-610" element={</>} /> */}
+            {/* <Route path="/our-products/cass/front-mounted-ultrasonic-sensor-with-built-in-rgb-indicator" element={</>} /> */}
+            {/* <Route path="/our-products/cass/gate-barrier-cp-020x" element={</>} /> */}
+            {/* <Route path="/our-products/cass/indoor-display-cp-235" element={</>} /> */}
+            {/* <Route path="/our-products/cass/license-plate-recognition-camera-cp-905a" element={</>} /> */}
+            {/* <Route path="/our-products/cass/long-range-rfid-reader-cp-802" element={</>} /> */}
+            {/* <Route path="/our-products/cass/manual-cashier-cp-700" element={</>} /> */}
+            {/* <Route path="/our-products/cass/node-controller-cp-133" element={</>} /> */}
+            {/* <Route path="/our-products/cass/pgs-software" element={</>} /> */}
+            {/* <Route path="/our-products/cass/pms-server-cp-4050" element={</>} /> */}
+            {/* <Route path="/our-products/cass/reco-anpr-software" element={</>} /> */}
+            {/* <Route path="/our-products/cass/sector-controller-cp-150" element={</>} /> */}
+            {/* <Route path="/our-products/cass/zone-controller-cp-132" element={</>} /> */}
 
             {/* Magnetic Product Details Route */}
             <Route path="/our-products/magnetic/terminal-ms" element={<Terminal/>} />

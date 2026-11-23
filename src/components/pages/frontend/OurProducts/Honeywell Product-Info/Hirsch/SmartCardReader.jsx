@@ -32,7 +32,7 @@ const SmartCardReader = () => {
           
           {/* Main Content Area */}
           <main className="lg:col-span-9 bg-gray-200 dark:bg-[#1e1e22] p-8 rounded shadow-sm border border-transparent dark:border-gray-800 transition-colors duration-300">
-            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium italic">
+            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
               Deliver unparalleled security and flexibility for government PACS, combining high-assurance smart card technology with FICAM compliance and versatile authentication options.
             </p>
 

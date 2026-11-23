@@ -76,7 +76,7 @@ const AR727H = () => {
             <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Technical Specification:</h2>
             <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
               <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
-                <thead className="divide-y divide-gray-800 p-2.5 font-bold uppercase tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
+                <thead className="divide-y divide-gray-800 p-2.5 font-bold tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
                   <tr>
                     <th className="dark:text-blue-400 p-2 border-r text-black text-[17px] border-black w-1/4">
                     Built-In Operation Mode
@@ -95,113 +95,113 @@ const AR727H = () => {
                 <tbody>
                   {techSpecs.map((spec, index) => (
                     <tr key={index} className={index % 2 === 0 ? 'dark:bg-gray-700' : 'bg-gray-00'}>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.label}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.m4}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.m6}</td>
-                      <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.m8}</td>
+                      <td className="p-2 border-r border-black border font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.label}</td>
+                      <td className="p-2 border-r border-black border font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.m4}</td>
+                      <td className="p-2 border-r border-black border font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.m6}</td>
+                      <td className="p-2 border-r border-black border font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">{spec.m8}</td>
                     </tr>
                   ))}
                   {/* Static rows for long values */}
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                         Access Mode</td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Card only, card or pin, card and pin</td>
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Card only, card or pin, card and pin</td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                         Access Pin Number Format</td>
-                    <td colSpan="1" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="1" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                         5 digit user num + 4 digit pin
                     </td>
-                    <td colSpan="1" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="1" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                         Public pin 4 digit
                     </td>
-                    <td colSpan="1" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="1" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                          User pin 4 digit
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                         Big LCD Screen</td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Resolution 128 x 64 | 4 text lines with 16 characters each line</td>
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">Resolution 128 x 64 | 4 text lines with 16 characters each line</td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                        Wiegand Port
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       1 input port (selectable WG26 or 34)
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       Push Button Input
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       1 negative trigger input
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       Alarm Sensor Input
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       1 negative trigger input
                     </td>
                   </tr>
-                   <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                   <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Door Output (Dry Contact)
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      0.1-600 sec N.O/N.C, max 24V-1A
                     </td>
                   </tr>
-                   <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                   <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Alarm Output (Open Collector)
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                     0.1-600 sec, active low output
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                        Reader RF Frequency
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       125KHz or Mifare 13.56MHz
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                        Reading Range
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                        Approx 10cm (4 inch)
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                        Data Communication
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       RS485-9600bps (N, 8, 1)
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                      Power Consumption
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                       10-24V, less than 3W
                     </td>
                   </tr>
-                  <tr className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                  <tr>
+                    <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                        Dimension, Weight
                     </td>
-                    <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                    <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                        126 (H) x 91 (W) X 46 (D) mm, 210 gram
                     </td>
                   </tr>
@@ -215,36 +215,36 @@ const AR727H = () => {
               <h2 className="dark:text-blue-400 font-bold text-xl text-black mb-4 mt-5">AR721U Wiegand Specification</h2>
                   <div className="overflow-x-auto border border-black">
                    <table className="w-full text-xs text-left">
-                     <thead className="bg-gray-100 border-b border-black">
-                        <tr className="bg-gray-200 dark:bg-gray-800">
-                          <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                     <thead>
+                        <tr>
+                          <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                              RF frequency
                           </td>
-                          <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                          <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                              125KHz or Mifare 13.56MHz
                           </td>
                         </tr>
-                        <tr className="bg-gray-200 dark:bg-gray-800">
-                          <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                        <tr>
+                          <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                              Reading range
                           </td>
-                          <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                          <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                               5cm
                           </td>
                         </tr>
-                        <tr className="bg-gray-200 dark:bg-gray-800">
-                          <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                        <tr>
+                          <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                              Power Consumption	
                           </td>
-                          <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                          <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                              9-16V, less than 1.5W
                           </td>
                         </tr>
-                        <tr className="bg-gray-200 dark:bg-gray-800">
-                          <td className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                        <tr>
+                          <td className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                              Dimension, Weight
                           </td>
-                          <td colSpan="3" className="p-2 border-r border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
+                          <td colSpan="3" className="p-2 border-r border border-black font-semibold text-[17px] text-gray-800 dark:text-gray-200 leading-normal">
                              113 (H) x 71 (W) X 36 (D) mm, 90 gram
                           </td>
                         </tr>
@@ -311,7 +311,7 @@ const AR727H = () => {
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>

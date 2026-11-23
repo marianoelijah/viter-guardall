@@ -26,7 +26,7 @@ const AR331HS = () => {
         {/* LEFT CONTENT */}
         <div className="lg:col-span-2 bg-gray-200 p-8 rounded-lg shadow-sm dark:bg-[#1e1e22] border border-gray-400 dark:border-gray-800 transition-colors duration-300">
 
-          <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
+          <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
            With a sleek design and  silverblack color, this contactless door access can read EM or Mifare proximity cards. 
           </p>
 
@@ -39,7 +39,7 @@ const AR331HS = () => {
           </p>
 
           {/* Product Features */}
-          <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl mb-3 text-black dark:text-blue-400 transition-colors">Product Features:</h2>
+          <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl mb-5 text-black dark:text-blue-400 transition-colors">Product Features:</h2>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 list-disc ml-5 text-[17px] text-gray-800 dark:text-gray-300">
             <li>Output format: WG 26 / 34, ABA II, ASYNC 9600, N, 8, 1</li>
             <li>Support standard 125Khz EM card</li>
@@ -50,11 +50,11 @@ const AR331HS = () => {
           </ul>
 
           {/* Technical Specification */}
-          <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Technical Specification:</h2>
+          <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl mb-5 mt-5 text-black dark:text-blue-400 transition-colors">Technical Specification:</h2>
 
           <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
             <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
-              <tbody className="divide-y divide-gray-800 p-2.5 font-bold uppercase tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
+              <tbody className="divide-y divide-gray-800 p-2.5 font-bold tracking-widest text-gray-800 dark:text-blue-400 text-[17px] border-b border-gray-500 dark:border-gray-700">
 
                 {[
                   ["Model", "AR331HSAR331HT", "AR331HS_MAR331HT_M"],

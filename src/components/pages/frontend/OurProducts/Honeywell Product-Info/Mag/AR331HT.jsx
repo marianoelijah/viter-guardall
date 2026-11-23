@@ -26,7 +26,7 @@ const AR331HT = () => {
         {/* LEFT CONTENT */}
         <div className="lg:col-span-2 bg-gray-200 p-8 rounded-lg shadow-sm dark:bg-[#1e1e22] border border-gray-400 dark:border-gray-800 transition-colors duration-300">
 
-          <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
+          <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
            A weatherproof-card door access with built-in touchpad and can read proximity cards for contactless access. 
           </p>
 
@@ -90,11 +90,11 @@ const AR331HT = () => {
                   ["Dimensions (mm)", "114(L)X78(W)X33(H)"],
                   ["Weight (g)", "290±10"],
                 ].map((row, index) => (
-                  <tr key={index} className="bg-gray-200 dark:bg-gray-800">
-                    <td className="p-3 text-gray-800 dark:text-gray-300 text-[15px] leading-normal">
+                  <tr key={index} className="bg-gray-200 dark:bg-gray-800 ">
+                    <td className="p-3 text-gray-800 dark:text-gray-300 text-[15px] leading-normal ">
                       {row[0]}
                     </td>
-                    <td className="p-3">{row[1]}</td>
+                    <td className="p-3 ">{row[1]}</td>
                     <td className="p-3">{row[2] || ""}</td>
                   </tr>
                 ))}

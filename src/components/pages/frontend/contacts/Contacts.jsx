@@ -99,7 +99,7 @@ const Contacts = () => {
     <div className="min-h-screen bg-slate-200 dark:bg-[#121214] font-poppins selection:bg-blue-100 dark:selection:bg-blue-900 transition-colors duration-300">
       {/* Header Section */}
       <section className="pt-20 pb-12 text-center px-6">
-        <h1 className="text-4xl md:text-7xl font-bold text-[#2257a0] dark:text-blue-400 mb-4 md:mb-6 tracking-tight transition-colors">
+        <h1 className="text-5xl md:text-7xl font-bold text-[#2257a0] dark:text-blue-400 mb-4 md:mb-6 tracking-tight">
           Contact Us
         </h1>
         <h2 className="text-3xl md:text-5xl font-bold text-[#2257a0] dark:text-blue-400 mb-4 md:mb-6 tracking-tight transition-colors">

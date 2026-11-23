@@ -75,6 +75,7 @@ const HirschMx1Me = () => {
               <h2 className="font-bold text-xl mb-4 text-black dark:text-blue-400 transition-colors">Technical Specification:</h2>
               <div className="border border-gray-500 dark:border-gray-700 rounded-sm overflow-hidden">
                 <table className="w-full text-[11px] text-left border-collapse">
+                  
                   <tbody>
                     {technicalData.map((row, idx) => (
                       row.type === 'header' ? (
@@ -85,8 +86,12 @@ const HirschMx1Me = () => {
                         </tr>
                       ) : (
                         <tr key={idx} className="border-b border-gray-200 dark:border-gray-700/60 last:border-0 hover:bg-slate-50/50 dark:hover:bg-gray-700/30 transition-colors">
-                          <td className="p-3 font-bold w-1/3 border-r text-[17px] text-black dark:text-gray-200 border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800/80">{row.label}</td>
-                          <td className="p-3 text-gray-800 dark:text-gray-300 text-[15px] leading-normal">{row.value}</td>
+                          <td className="p-3 font-bold w-1/3 border-r text-[17px] text-black dark:text-gray-200 border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800/80">
+                            {row.label}
+                          </td>
+                          <td className="p-3 text-gray-800 dark:text-gray-300 text-[15px] leading-normal">
+                            {row.value}
+                          </td>
                         </tr>
                       )
                     ))}

@@ -35,7 +35,7 @@ const CDUE130L = () => {
           
           {/* Left Column: Product Info */}
           <div className="lg:col-span-3">
-            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4 font-medium">
+            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-l-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
                A dual frequency keycard with 0.84mm thickness and can be used for AR300U mid range readers. 
             </p>
 
@@ -51,7 +51,9 @@ const CDUE130L = () => {
 
             {/* Technical Specifications Table */}
             <section>
-              <h2 className="font-bold text-xl text-black dark:text-blue-400 mb-4 transition-colors">Technical Specification:</h2>
+              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold dark:text-blue-400 transition-colorsfont-bold text-blackfont-bold text-xl mb-2 text-black">
+                Technical Specification:
+              </h2>
               <div className="border border-gray-500 dark:border-gray-700 overflow-hidden rounded-sm">
                 <table className="w-full border border-gray-800 text-gray-800 divine-x border-r text-[17px]">
                  
@@ -130,7 +132,7 @@ const CDUE130L = () => {
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>
