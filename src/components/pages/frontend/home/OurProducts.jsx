@@ -31,7 +31,7 @@ const OurProducts = () => {
   if (loading) {
     return (
       <div className="py-20 text-center text-gray-700 dark:text-gray-300 bg-white dark:bg-[#121214] transition-colors duration-300">
-        Loading Products...
+        Loading Featured Products...
       </div>
     );
   }
@@ -43,7 +43,8 @@ const OurProducts = () => {
           Our Products
         </h2>
         <p className="text-black dark:text-gray-300 md:text-2xl text-xl max-w-3xl mx-auto mb-12 leading-relaxed">
-          Guard-All offers a comprehensive range of state-of-the-art electronic security products tailored to meet diverse security needs.
+          Guard-All offers a comprehensive range of state-of-the-art 
+          electronic security products tailored to meet diverse security needs.
         </p>
 
         <div className="relative px-12">
@@ -52,7 +53,7 @@ const OurProducts = () => {
             spaceBetween={30}
             slidesPerView={1}
             navigation={true}
-            loop={products.length > 4} // Only loop if we have enough products
+            loop={products.length > 4} // Only loop if we have enough products // it won't loop if the products is only 3
             autoplay={{
               delay: 5000,
               disableOnInteraction: false,

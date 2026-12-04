@@ -249,9 +249,7 @@ import P8010 from "./components/pages/frontend/OurProducts/Honeywell Product-Inf
 import E4041 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Orbita/E4041";
 import ER3092 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Orbita/ER3092";
 import E3041 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Orbita/E3041";
-import CP020X from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP020X";
-import CP555 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP555";
-import CP505 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP505";
+
 import SP7000 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/SP7000";
 import SP6000 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/SP6000";
 import SP5500 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/SP5500";
@@ -468,6 +466,25 @@ import HTHD from "./components/pages/frontend/OurProducts/Honeywell Product-Info
 import CBHCB from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/CBHCB";
 import Manual from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/Manual";
 import Sounder from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Paradox/Sounder";
+import CP900A from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP900A";
+import CP2000 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP2000";
+import CP135 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP135";
+import CP510 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP510";
+import CP610 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP610";
+import CP101 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP101";
+import CP020X from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP020X";
+import CP235 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP235";
+import CP905A from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP905A";
+import CP802 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP802";
+import CP700 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP700";
+import CP133 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP133";
+import PGS from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/PGS";
+import CP4050 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP4050";
+import RECO from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/RECO";
+import CP150 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP150";
+import CP132 from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/CP132";
+import TokenAcceptor from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/TokenAcceptor";
+import TicketScanner from "./components/pages/frontend/OurProducts/Honeywell Product-Info/Cass/TicketScanner";
 
 
  const ScrollToTop = () => {
@@ -975,29 +992,33 @@ const App = () => {
             {/* Cass Product Details Route */}
             <Route path="/products/cass" element={<Cass/>} />
 
-              {/* REMOVED ON THE SERVER - NEED TO UPDATES */}
-            <Route path="/our-products/cass/gate-barrier" element={<CP020X/>} />
-            <Route path="/our-products/cass/token-acceptor" element={<CP555/>} />
-            <Route path="/our-products/cass/ticket-scanner" element={<CP505/>} />
+            {/* Additional Products of CASS */}
+            <Route path="/our-products/cass/automatic-number-plate-recognition-cp-900a" element={<CP900A/>} />
+            <Route path="/our-products/cass/automatic-pay-station-cp-2000" element={<CP2000/>} />
+            <Route path="/our-products/cass/central-controller-cp-135" element={<CP135/>} />
 
-              {/* Additional Products of CASS */}
-            {/* <Route path="/our-products/cass/automatic-number-plate-recognition-cp-900a" element={</>} /> */}
-            {/* <Route path="/our-products/cass/automatic-pay-station-cp-2000" element={</>} /> */}
-            {/* <Route path="/our-products/cass/central-controller-cp-135" element={</>} /> */}
-            {/* <Route path="/our-products/cass/entry-station-cp-510" element={</>} /> */}
-            {/* <Route path="/our-products/cass/exit-station-cp-610" element={</>} /> */}
-            {/* <Route path="/our-products/cass/front-mounted-ultrasonic-sensor-with-built-in-rgb-indicator" element={</>} /> */}
-            {/* <Route path="/our-products/cass/gate-barrier-cp-020x" element={</>} /> */}
-            {/* <Route path="/our-products/cass/indoor-display-cp-235" element={</>} /> */}
-            {/* <Route path="/our-products/cass/license-plate-recognition-camera-cp-905a" element={</>} /> */}
-            {/* <Route path="/our-products/cass/long-range-rfid-reader-cp-802" element={</>} /> */}
-            {/* <Route path="/our-products/cass/manual-cashier-cp-700" element={</>} /> */}
-            {/* <Route path="/our-products/cass/node-controller-cp-133" element={</>} /> */}
-            {/* <Route path="/our-products/cass/pgs-software" element={</>} /> */}
-            {/* <Route path="/our-products/cass/pms-server-cp-4050" element={</>} /> */}
-            {/* <Route path="/our-products/cass/reco-anpr-software" element={</>} /> */}
-            {/* <Route path="/our-products/cass/sector-controller-cp-150" element={</>} /> */}
-            {/* <Route path="/our-products/cass/zone-controller-cp-132" element={</>} /> */}
+            <Route path="/our-products/cass/entry-station-cp-510" element={<CP510/>} />
+            <Route path="/our-products/cass/exit-station-cp-610" element={<CP610/>} />
+            <Route path="/our-products/cass/front-mounted-ultrasonic-sensor-with-built-in-rgb-indicator-cp-101" element={<CP101/>} />
+            
+            <Route path="/our-products/cass/gate-barrier-cp-020x" element={<CP020X/>} />
+            <Route path="/our-products/cass/indoor-display-cp-235" element={<CP235/>} />
+            <Route path="/our-products/cass/license-plate-recognition-camera-cp-905a" element={<CP905A/>} />
+            
+            <Route path="/our-products/cass/long-range-rfid-reader-cp-802" element={<CP802/>} />
+            <Route path="/our-products/cass/manual-cashier-cp-700" element={<CP700/>} />
+            <Route path="/our-products/cass/node-controller-cp-133" element={<CP133/>} />
+
+            <Route path="/our-products/cass/pgs-software" element={<PGS/>} />
+            <Route path="/our-products/cass/pms-server-cp-4050" element={<CP4050/>} />
+            <Route path="/our-products/cass/reco-anpr-software" element={<RECO/>} />
+            
+            <Route path="/our-products/cass/sector-controller-cp-150" element={<CP150/>} />
+            <Route path="/our-products/cass/zone-controller-cp-132" element={<CP132/>} />
+            {/* <Route path="/our-products/cass/wireless-magnetic-sensor-system" element={</>} /> */}
+
+            <Route path="/our-products/cass/token-acceptor" element={<TokenAcceptor/>} />
+            <Route path="/our-products/cass/ticket-scanner" element={<TicketScanner/>} />
 
             {/* Magnetic Product Details Route */}
             <Route path="/our-products/magnetic/terminal-ms" element={<Terminal/>} />

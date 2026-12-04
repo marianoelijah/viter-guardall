@@ -92,11 +92,11 @@ const AboutLegacy = () => {
           <div className="grid grid-cols-3 gap-8 border-t border-gray-300 dark:border-gray-800 pt-8">
             {stats.map((stat, index) => (
               <div key={index} className="text-left">
-                <div className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tabular-nums">
+                <div className="text-4xl md:text-5xl font-black text-gray-900 hover:text-[#ff5f31] dark:text-white tabular-nums">
                   <AnimatedCounter target={stat.value} duration={1500} />
                   {stat.suffix}
                 </div>
-                <div className="text-lg md:text-sm text-gray-600 dark:text-gray-400 mt-2 leading-tight uppercase tracking-wider font-semibold">
+                <div className="text-lg md:text-sm text-gray-800 hover:text-[#ff5f31] dark:text-gray-400 mt-2 leading-tight uppercase tracking-wider font-semibold">
                   {stat.label.split(' ').map((word, i) => (
                     <span key={i} className="block">{word}</span>
                   ))}
