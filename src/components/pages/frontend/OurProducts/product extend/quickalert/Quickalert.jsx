@@ -1,189 +1,342 @@
+
 import React from 'react';
 import { NavLink } from 'react-router-dom';
+import {
+  ShieldCheck,
+  Clock,
+  Ambulance,
+  Video,
+  ArrowRight,
+  Phone,
+  ChevronRight,
+  Radio,
+} from 'lucide-react';
+
+const otherServices = [
+  { name: 'Vehicle Barrier System and Pedestrian Barriers', path: '/products/magnetic' },
+  { name: 'Intrusion / Burglary Alarm Systems', path: '/products/paradox' },
+  { name: 'CCTVs', path: '/products/dahua' },
+  { name: 'Detection Systems', path: '/products/gilardoni' },
+  { name: 'Fire Alarm', path: '/products/detnov' },
+  { name: 'Audio-Video Intercom & PA-BGM', path: '/products/honeywell' },
+  { name: 'Vesda System (Aspirating Smoke Detection)', path: '/our-products/vesda/vesda-eves' },
+  { name: 'Forensic Examination', path: '/products/foster-freeman' },
+  { name: 'Guard Tour Systems', path: '/products/ebs' },
+  { name: 'Hotel Locking Systems and Hotel Safes', path: '/products/onity' },
+  { name: 'Parking Management / Parking Guidance System', path: '/products/cass' },
+  { name: 'Quick Alert', path: '/products/quick-alert' },
+];
+
+const services = [
+  {
+    title: 'Central Monitoring Station',
+    image: '/assets/image/QUICK IMG/central.jpg',
+    desc: 'We ensure your safety and security through 24/7/365 alarm monitoring.',
+    icon: Clock,
+  },
+  {
+    title: 'Lifeline Ambulance',
+    image: '/assets/image/QUICK IMG/ambulance.jpg',
+    desc: 'Dedicated emergency medical assistance and ambulance services.',
+    icon: Ambulance,
+  },
+  {
+    title: 'CMS Remote Video Monitoring',
+    image: '/assets/image/QUICK IMG/cms_remote.jpg',
+    desc: 'Remote video surveillance to help protect your premises around the clock.',
+    icon: Video,
+  },
+];
 
 const QuickAlert = () => {
-
-  const otherServices = [
-    { name: 'Vehicle Barrier System and Pedestrian Barriers', path: '/products/magnetic' },
-    { name: 'Intrusion/ Burglary Alarm Systems', path: '/products/paradox' },
-    { name: 'CCTVs', path: '/products/dahua' },
-    { name: 'Detection Systems', path: '/products/gilardoni' },
-    { name: 'Fire Alarm', path: '/products/detnov' },
-    { name: 'Audio-Video Intercom & PA-BGM', path: '/products/honeywell' },
-    { name: 'Vesda System (Aspirating Smoke Detection)', path: '/our-products/vesda/vesda-eves' },
-    { name: 'Forensic Examination', path: '/products/foster-freeman' },
-    { name: 'Guard Tour Systems', path: '/products/ebs' },
-    { name: 'Hotel Locking Systems and Hotel Safes', path: '/products/onity' },
-    { name: 'Parking Management / Parking Guidance System', path: '/products/cass' },
-    { name: 'Quick Alert', path: '/products/quick-alert' }
-  ];
-
   return (
-    <div className="bg-gray-100 dark:bg-[#121214] min-h-screen font-sans transition-colors duration-300">
-      {/* Header Banner */}
-      <header className="bg-blue-200 dark:bg-blue-950/60 text-white text-center py-6 shadow-md transition-colors duration-300">
-        <h1 className="text-4xl md:text-7xl text-[#2257a0] dark:text-blue-400 mb-6 drop-shadow-sm tracking-tight transition-colors">
-          QUICKALERT
-        </h1>
-      </header>
+    <div className="min-h-screen bg-gray-50 dark:bg-[#121214] font-sans text-gray-800 dark:text-gray-200 transition-colors duration-300">
 
-      {/* Grid container */}
-      <main className="max-w-7xl mx-auto p-4 md:p-8 grid grid-cols-1 lg:grid-cols-5 gap-8">  
-        
-        {/* Main Content Area (3/5 width) */}
-        <div className="lg:col-span-3 space-y-8">
-          <div className="main_content">
-            <div className="main-area_container">
-              <div className="content_wrapper mb-8 bg-slate-300 dark:bg-[#1e1e22] rounded shadow-lg p-6 border border-transparent dark:border-gray-800 transition-colors duration-300">
-                <section className="relative h-64 md:h-80 bg-black rounded overflow-hidden shadow-xl">
-                    <img 
-                      src="/assets/image/QUICK IMG/247365.jpg"
-                      alt="Control Room" 
-                      className="w-full h-full object-cover opacity-60 filter dark:brightness-105"
-                    />
-                    <div className="absolute inset-0 flex flex-col justify-center px-8">
-                      <h2 className="text-white text-2xl md:text-3xl font-bold">
-                        24 - 7 - 365 CENTRAL MONITORING STATION
-                      </h2>
-                      <p className="text-green-400 dark:text-green-300 font-semibold">
-                        A Guard-All Company
-                      </p>
-                    </div>
-                </section>
+      {/* Hero Banner */}
+      <section className="relative min-h-[320px] md:min-h-[420px] flex items-center overflow-hidden bg-[#102d56]">
+        <img
+          src="/assets/image/QUICK IMG/247365.jpg"
+          alt="QuickAlert 24/7 Central Monitoring Station"
+          className="absolute inset-0 w-full h-full object-cover opacity-40"
+        />
 
-                <div className="catalog_wrapper">
-                  <div className="catalog_image">
-                    <div className="catalog-image_wrapper">
-                      <img 
-                        src="/assets/image/QUICK IMG/quickie.jpg" 
-                        alt="Quick Alert Catalog" 
-                        className="catalog_img mb-4 mt-4 filter dark:brightness-105 rounded" 
-                      />
-                    </div>
-                  </div>
-                </div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#071b35] via-[#102d56]/90 to-transparent" />
 
-                <section className="p-6 rounded shadow-sm border-l-4 border-red-500 bg-white/50 dark:bg-gray-800/50 transition-colors">
-                  <h2 className="text-red-600 dark:text-red-400 font-bold mx-auto mb-5 text-xl">
-                    Standpoint
-                  </h2>
-                  <p className="text-black dark:text-gray-300 text-xl leading-relaxed">
-                    Quick Alert is a full service Central Monitoring Station (CMS) devoted to monitoring a range of alarms including; 
-                    intrusion, fire and panic alarms. QuickAlert is a wholly owned subsidiary of Guard-All Electronic Security Systems, Inc. 
-                    QuickAlert uses state-of-the-art equipment to monitor our clients’ premises 24-hours a day 
-                    nationwide from our headquarters in Makati.
-                  </p>
-                  <ul className="mt-4 space-y-1 text-lg text-black dark:text-gray-300 list-disc list-inside">
-                    <li>Central Monitoring Station</li>
-                    <li>Lifeline Ambulance Service</li>
-                    <li>CMS Remote Video Monitoring</li>
-                  </ul>
-                </section>
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-10 py-16">
+          <div className="max-w-3xl">
+            <div className="flex items-center gap-2 mb-5 text-blue-200">
+              <Radio size={20} />
+              <span className="text-sm font-semibold uppercase tracking-[0.25em]">
+                A Guard-All Company
+              </span>
+            </div>
 
-                <section className="space-y-4 mt-20">
-                  <h2 className="text-red-600 dark:text-red-400 font-bold uppercase tracking-widest mb-3 text-2xl transition-colors">
-                    Quick Alert Services
-                  </h2> 
+            <h1 className="text-4xl md:text-6xl font-extrabold text-white leading-tight tracking-tight">
+              QUICK<span className="text-orange-500">ALERT</span>
+            </h1>
 
-                  <ServiceCard 
-                    title="Central Monitoring Station" 
-                    image="/assets/image/QUICK IMG/central.jpg"
-                    desc="We ensure your safety and security via surveillance 24/7/365."
-                  />
+            <h2 className="mt-5 text-xl md:text-3xl font-bold text-white leading-snug">
+              24/7/365 Central Monitoring Station
+            </h2>
 
-                  <ServiceCard 
-                    title="Lifeline Ambulance" 
-                    image="/assets/image/QUICK IMG/ambulance.jpg"
-                    desc="Dedicated to providing state-of-the-art emergency medical services."
-                  />
+            <p className="mt-4 text-gray-200 text-base md:text-lg leading-relaxed max-w-xl">
+              Around-the-clock monitoring and emergency response solutions
+              designed to protect your people, property, and business.
+            </p>
 
-                  <ServiceCard 
-                    title="CMS Remote Video Monitoring" 
-                    image="/assets/image/QUICK IMG/cms_remote.jpg"
-                    desc="Dedicated to providing state-of-the-art emergency medical services."
-                  />
-                </section>
-              </div>
-            </div> 
-          </div>    
-        </div>
-        
-        {/* Sidebar Area (2/5 width) */}
-        <aside className="lg:col-span-2 space-y-6 mx-5">
-          <div className="bg-gray-50 dark:bg-[#1e1e22] p-6 rounded-lg border border-gray-200 dark:border-gray-800 shadow-sm transition-colors duration-300">
-            <h3 className="font-bold text-xl text-gray-800 dark:text-blue-400 border-b border-gray-200 dark:border-gray-700 pb-3 mb-4 transition-colors">
-              Other Services
-            </h3>
-            <ul className="space-y-3.5">
-              {otherServices.map((service, i) => (
-                <li key={i} className="text-base md:text-lg text-gray-600 dark:text-gray-300 flex items-start">
-                  <span className="w-2 h-2 bg-red-500 rounded-full mr-3 mt-2.5 flex-shrink-0"></span>
-                  <NavLink 
-                    to={service.path} 
-                    className={({ isActive }) => 
-                      `hover:text-blue-600 dark:hover:text-blue-400 transition-colors block ${isActive ? 'text-blue-600 dark:text-blue-400 font-bold' : ''}`
-                    }
-                  >
-                    {service.name}
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
+            <NavLink
+              to="/contacts"
+              className="inline-flex items-center gap-3 mt-8 px-7 py-3.5 bg-[#ff5f31] hover:bg-orange-600 text-white font-bold rounded-md transition-all duration-300"
+            >
+              Get in Touch <ArrowRight size={18} />
+            </NavLink>
           </div>
+        </div>
+      </section>
 
-          {/* Contact Card */}
-          <div
-            className="relative min-h-[260px] overflow-hidden rounded-xl p-8 text-white shadow-md bg-cover bg-center bg-blend-multiply bg-blue-900/85 dark:bg-blue-950/90"
-            style={{ backgroundImage: "url('/dist/assets/image/Our Products/quickalert.jpg')" }}
-          >
-            <div className="relative z-10 flex flex-col justify-between h-full">
-              <div>
-                <h3 className="mb-4 text-2xl font-bold leading-tight tracking-wide">
-                  Secure Your Peace Of Mind Today
-                </h3>
-                <p className="mb-6 text-sm text-gray-200 font-medium leading-relaxed">
-                  Contact Guard-All now for a customized security solution that protects what matters most.
+      {/* Main Content */}
+      <main className="max-w-7xl mx-auto px-5 md:px-8 py-12 lg:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+
+          {/* Main Column */}
+          <div className="lg:col-span-8 space-y-12">
+
+            {/* Introduction */}
+            <section>
+              <div className="flex items-center gap-3 mb-6">
+                <div className="w-1.5 h-9 bg-[#ff5f31] rounded-full" />
+                <div>
+                  <p className="text-sm font-bold text-[#ff5f31] uppercase tracking-widest">
+                    About QuickAlert
+                  </p>
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white">
+                    Your Security, Our Priority
+                  </h2>
+                </div>
+              </div>
+
+              <div className="bg-white dark:bg-[#1e1e22] rounded-xl p-6 md:p-8 shadow-sm border border-gray-400 dark:border-gray-800">
+                <p className="text-gray-600 dark:text-gray-300 leading-8 text-xl md:text-lg">
+                  Quick Alert is a full-service Central Monitoring Station
+                  (CMS) devoted to monitoring a range of alarms, including
+                  intrusion, fire, and panic alarms. Quick Alert is a wholly
+                  owned subsidiary of Guard-All Electronic Security Systems,
+                  Inc. QuickAlert uses state-of-the-art equipment to monitor
+                  our clients’ premises 24 hours a day nationwide from our
+                  headquarters in Makati.
+                </p>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 ">
+                  {[
+                    'Central Monitoring Station',
+                    'Lifeline Ambulance Service',
+                    'CMS Remote Video Monitoring',
+                    'Troubleshooting System',
+                    'Manage the System Alarm',
+                    'The Security, Our Priority',
+                  ].map((item) => (
+                    <div
+                      key={item}
+                      className="flex items-start gap-3 p-4 bg-gray-50 dark:bg-gray-800/70 rounded-lg"
+                    >
+                      <ShieldCheck className="text-[#ff5f31] shrink-0 mt-1" size={20} />
+                      <span className="text-lg font-semibold text-gray-700 dark:text-gray-200">
+                        {item}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            {/* Catalog */}
+            <section className="bg-white dark:bg-[#1e1e22] rounded-xl p-5 md:p-8 shadow-sm border border-gray-100 dark:border-gray-800">
+              <div className="text-center mb-6">
+                <p className="text-sm text-[#ff5f31] hover:text-[#0f48b9] font-bold uppercase tracking-widest">
+                  Product Information
+                </p>
+                <h2 className="text-2xl font-bold mt-2 text-gray-900 dark:text-white">
+                  Quick Alert Catalog
+                </h2>
+              </div>
+
+              <img
+                src="/assets/image/QUICK IMG/quickie.jpg"
+                alt="QuickAlert Service Catalog"
+                className="w-full max-w-3xl mx-auto h-auto object-contain rounded-lg"
+              />
+            </section>
+
+            {/* Services */}
+            <section>
+              <div className="mb-7">
+                <p className="text-xl text-[#ff5f31] font-bold uppercase tracking-widest">
+                  What We Offer
+                </p>
+                <h2 className="text-2xl md:text-4xl font-bold mt-2 text-gray-900 dark:text-white">
+                  QuickAlert Services
+                </h2>
+                <p className="mt-3 text-gray-500 dark:text-gray-400">
+                  Comprehensive monitoring and emergency response solutions
+                  for your security needs. <br/>
+
+                  
                 </p>
               </div>
-                      
-              <NavLink 
-                to="/contacts" 
-                className="inline-block w-full rounded-xl bg-[#0f3e90] dark:bg-blue-600 px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] dark:hover:bg-[#ff5f31]"
-              >
-                CONTACT US TODAY
-              </NavLink>
-            </div>
-          </div>
-        </aside>
 
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {services.map((service) => {
+                  const Icon = service.icon;
+
+                  return (
+                    <div
+                      key={service.title}
+                      className="group relative h-64 rounded-xl overflow-hidden shadow-md"
+                    >
+                      <img
+                        src={service.image}
+                        alt={service.title}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      />
+
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
+
+                      <div className="absolute bottom-0 left-0 right-0 p-6">
+                        <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#ff5f31] text-white mb-3">
+                          <Icon size={21} />
+                        </div>
+
+                        <h3 className="text-white text-lg font-bold uppercase">
+                          {service.title}
+                        </h3>
+
+                        <p className="text-gray-200 text-sm mt-2 leading-relaxed">
+                          {service.desc}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+
+            {/* Bottom CTA */}
+            <section className="rounded-xl bg-[#103071dc] p-7 md:p-10 text-white">
+              <h2 className="text-2xl md:text-3xl font-bold">
+                Protect What Matters Most.
+              </h2>
+              <p className="mt-3 text-blue-100 leading-relaxed max-w-2xl">
+                Let Guard-All help you find the right security and monitoring
+                solution for your property or business.
+              </p>
+
+              <NavLink
+                to="/contacts"
+                className="inline-flex items-center gap-2 mt-6 bg-[#a59e7b44] hover:bg-[#ff5f31] hover:bg-orange-600 px-6 py-3 rounded-md font-bold transition-colors"
+              >
+                Contact Our Team <ArrowRight size={18} />
+              </NavLink>
+            </section>
+          </div>
+
+          {/* Sidebar */}
+          <aside className="lg:col-span-4 space-y-7">
+
+            {/* Other Services */}
+            <div className="bg-[#aed1f3] dark:bg-[#1e1e22] rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden">
+              <div className="p-6 border-b border-gray-100 dark:border-gray-800">
+                <p className="text-xl text-[#ff5f31] font-bold uppercase tracking-widest">
+                  Explore
+                </p>
+                <h3 className="text-2xl font-bold mt-1 text-gray-900 dark:text-white">
+                  Other Services
+                </h3>
+              </div>
+
+              <nav className="p-3">
+                {otherServices.map((service) => (
+                  <NavLink
+                    key={service.path}
+                    to={service.path}
+                    className={({ isActive }) =>
+                      `flex items-center justify-between gap-3 px-4 py-3 rounded-lg text-x transition-all duration-200 group ${
+                        isActive
+                          ? 'bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-400 font-bold'
+                          : 'text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 hover:text-[#ff5f31]'
+                      }`
+                    }
+                  >
+                    <span>{service.name}</span>
+                    <ChevronRight
+                      size={16}
+                      className="shrink-0 opacity-40 group-hover:opacity-100"
+                    />
+                  </NavLink>
+                ))}
+              </nav>
+            </div>
+
+            {/* Contact Card */}
+            <div
+              className="relative min-h-[300px] overflow-hidden rounded-xl shadow-lg bg-cover bg-center"
+              style={{
+                backgroundImage:
+                  "linear-gradient(135deg, rgba(7,27,53,.94), rgba(16,45,86,.85)), url('/dist/assets/image/Our Products/quickalert.jpg')",
+              }}
+            >
+              <div className="relative z-10 p-7 flex flex-col justify-between min-h-[300px]">
+                <div>
+                  <div className="w-12 h-12 flex items-center justify-center bg-[#ff5f31] rounded-lg mb-5">
+                    <Phone size={23} className="text-white" />
+                  </div>
+
+                  <h3 className="text-2xl font-bold text-white leading-tight">
+                    Secure Your Peace of Mind Today
+                  </h3>
+
+                  <p className="mt-4 text-x text-gray-200 leading-relaxed">
+                    Contact Guard-All for a customized security solution
+                    that protects what matters most.
+                  </p>
+                </div>
+
+                <NavLink
+                  to="/contacts"
+                  className="flex items-center justify-center gap-2 mt-8 w-full rounded-lg bg-[#a59e7b44] hover:bg-[#ff5f31] hover:bg-orange-600 px-5 py-3.5 text-sm font-bold text-white transition-colors"
+                >
+                  CONTACT US TODAY <ArrowRight size={17} />
+                </NavLink>
+              </div>
+            </div>
+
+          </aside>
+        </div>
       </main>
 
-      {/* Footer / Tags */}
-      <footer className="max-w-6xl mx-auto p-4 md:p-8">
-        <div className="flex flex-wrap gap-2 mb-6 text-xs md:text-lg">
-          {['Access Control', 'Intrusion Control', 'Object Inspection', 'Thermal Camera', 'Vehicle Security'].map(tag => (
-            <span key={tag} className="bg-[#ff5f31] text-white px-2 py-1 rounded shadow-sm">
-              {tag}
-            </span>
-          ))}
+      {/* Footer Tags */}
+      <footer className="border-t border-gray-200 dark:border-gray-800">
+        <div className="max-w-7xl mx-auto px-5 md:px-8 py-8">
+          <div className="flex flex-wrap gap-3 ">
+            {[
+              'Access Control',
+              'Intrusion Control',
+              'Object Inspection',
+              'Thermal Camera',
+              'Vehicle Security',
+            ].map((tag) => (
+              <span
+                key={tag}
+                className="px-4 py-2 rounded-full text-xs hover:text-[#ff5f31] md:text-sm font-semibold bg-gray-200 dark:bg-gray-800 text-gray-700 dark:text-gray-300"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
         </div>
       </footer>
 
     </div>
   );
 };
-
-// Sub-component for Service Cards
-const ServiceCard = ({ title, image, desc }) => (
-  <div className="relative h-48 rounded overflow-hidden group shadow-md border border-transparent dark:border-gray-800">
-    <img src={image} alt={title} className="w-full h-full object-cover filter dark:brightness-90" />
-    <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-transparent flex items-center p-8">
-      <div className="max-w-xs text-white">
-        <h4 className="font-bold text-lg uppercase mb-1">{title}</h4>
-        <p className="text-xs opacity-90">{desc}</p>
-      </div>
-    </div>
-  </div>
-);
 
 export default QuickAlert;

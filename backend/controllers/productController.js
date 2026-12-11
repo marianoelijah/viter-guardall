@@ -49,6 +49,10 @@ export const getProductById = (req, res) => {
     FROM products p
     LEFT JOIN product_brands pb ON p.id = pb.product_id
     LEFT JOIN brands b ON pb.brand_id = b.id
+
+    RIGHT JOIN brands_product pb ON p.id = pb.brands_id
+    RIGHT JOIN product p ON bp.product_id = p.id
+    
     WHERE p.id = ?  
   `;
 

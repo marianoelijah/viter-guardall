@@ -86,7 +86,7 @@ const ContactlessProximity = () => {
                    OmniProx ISOCard (PVC4)
                 </th>
                 <th className="p-3 border-r border-gray-500 dark:border-gray-700 font-bold text-[15px] text-black dark:text-gray-200 bg-gray-200 dark:bg-gray-800/80 border">
-                  OmniProx ISO Card with Magnetic Stripe (PVC5
+                  OmniProx ISO Card with Magnetic Stripe (PVC5)
                 </th>
                 <th className="p-3 border-r border-gray-500 dark:border-gray-700 font-bold text-[15px] text-black dark:text-gray-200 bg-gray-200 dark:bg-gray-800/80 border">
                   OmniProx Clamshell Card (PX4)

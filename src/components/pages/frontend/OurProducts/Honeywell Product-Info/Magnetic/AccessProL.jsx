@@ -10,32 +10,38 @@ const ProductLayout = ({ title, subtitle, description, features, specs, sidebarI
   return (
     <>
     <Header />
-    <div className="bg-gray-100 min-h-screen font-sans text-slate-800">
+    <div className="bg-gray-100 dark:bg-[#121214] min-h-screen font-sans text-slate-800 dark:text-gray-200 transition-colors duration-300">
       {/* Banner Header */}
-      <header className="bg-[#7f95b8] text-white py-14 px-4 text-center">
+      <header className="bg-[#7f95b8] dark:bg-blue-950/70 text-white py-14 px-4 text-center transition-colors duration-300">
         <h1 className="text-5xl md:text-5xl font-bold max-w-5xl mx-auto leading-tight">
           {title}
         </h1>
       </header>
 
       {/* Content Container */}
-      <main className="max-w-6xl mx-auto bg-gray-200 shadow-xl my-10 p-6 md:p-12">
+      <main className="max-w-6xl mx-auto shadow-xl my-10 p-6 md:p-12">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-12">
           
           {/* Main Product Info */}
           <div className="lg:col-span-3">
-            <p className="text-[15px]  text-black mb-6">{subtitle}</p>
+            <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-1-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
+              {subtitle}
+            </p>
 
             <section className="mb-8">
-              <h2 className="font-bold text-xl text-black mb-2">Product Description:</h2>
-              <p className="text-[15px] text-black leading-relaxed whitespace-pre-line">
+              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl text-black dark:text-blue-400 mb-2 transition-colors">
+                Product Description:
+              </h2>
+              <p className="text-[17px] text-gray-800 dark:text-gray-300 mb-8 border-1-4 border-[#8ba4cc] dark:border-blue-500 pl-4">
                 {description}
               </p>
             </section>
 
             <section className="mb-10">
-              <h2 className="font-bold text-xl text-black mb-2">Product Features:</h2>
-              <ul className="list-disc ml-5 text-[15px] text-black space-y-1">
+              <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl text-black dark:text-blue-400 mb-2 transition-colors">
+                Product Features:
+              </h2>
+              <ul className="list-disc pl-6 text-gray-800 dark:text-gray-300 text-[17px] space-y-1 mb-8">
                 {features.map((feature, idx) => (
                   <li key={idx}>{feature}</li>
                 ))}
@@ -43,110 +49,112 @@ const ProductLayout = ({ title, subtitle, description, features, specs, sidebarI
             </section>
 
              {/* Technical Specifications Table */}
-              <div className="bg-gray-300 p-6 shadow rounded border border-r divine-y">
-            <h2 className="font-semibold text-black text-xl mb-4">Technical Specification</h2>
+              <div className="bg-gray-00 p-6 shadow rounded border border-r divine-y">
+            <h2 className="bg-gray-300 dark:bg-[#1e1e22] p-2 rounded shadow-sm border border-gray-400 dark:border-gray-800 duration-300 font-bold text-xl text-black dark:text-blue-400 mb-2 transition-colors">
+              Technical Specification:
+            </h2>
 
             <table className="border text-[15px] w-full">
               <tbody>
-                <tr className="bg-gray-300 font-bold ">
+                <tr>
                   <td colSpan="1" className="border-r border-black border p-2 ">
                   </td>
-                  <td colSpan="2" className="border border-r border-black text-black  p-2">
+                  <td colSpan="2" className="border border-r border-black text-black dark:text-blue-500 font-bold p-2">
                     Access Pro-L
                   </td>
-                  <td colSpan="2" className="border border-r border-black text-black p-2">
+                  <td colSpan="2" className="border border-r border-black text-black dark:text-blue-500 font-bold p-2">
                     Access Pro-H
                   </td>
                 </tr> 
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2">
                     Barrier Width
                   </td>
-                  <td colSpan="5" className="border border-r border-black p-2 text-black">
+                  <td colSpan="5" className="border border-r border-black p-2 text-black dark:text-white">
                     Max. 6.0w m
                   </td>
                 </tr>
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                     Opening/ Closing time
                   </td>
-                  <td colSpan="5" className="border border-r border-black p-2 text-black">
+                  <td colSpan="5" className="border border-r border-black p-2 text-black dark:text-white">
                     4.0 s
                   </td>
                 </tr>
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                     Power consumption
                   </td>
-                  <td colSpan="5" className="border border-r border-black p-2 text-black">
+                  <td colSpan="5" className="border border-r border-black p-2 text-black dark:text-white">
                     Max. 25 W
                   </td>
                 </tr> 
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                     Drive technology
                   </td>
-                  <td colSpan="5" className="border border-r border-black p-2 text-black">
+                  <td colSpan="5" className="border border-r border-black p-2 text-black dark:text-white">
                     MHTM
                   </td>
                 </tr> 
                
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                     Voltage
                   </td>
-                  <td colSpan="5" className="border-black  p-2 border text-black">
+                  <td colSpan="5" className="border-black  p-2 border text-black dark:text-white">
                     85 – 264 VAC, 50/60 Hz
                   </td>
                 </tr>
 
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                     Duty cycle
                   </td>
-                  <td colSpan="5" className="border-black  p-2 border text-black">
+                  <td colSpan="5" className="border-black  p-2 border text-black dark:text-white">
                     100 %
                   </td>
                 </tr>
 
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                     Housing dimensions (W x D x H)
                   </td>
-                  <td colSpan="2" className="border-black  p-2 border text-black">
+                  <td colSpan="2" className="border-black  p-2 border text-black dark:text-white">
                       315 x 360 x 915 mm
                   </td>
-                  <td colSpan="2" className="border-black  p-2 border text-black">
+                  <td colSpan="2" className="border-black  p-2 border text-black dark:text-white">
                       315 x 360 x 1115 mm
                   </td>
                 </tr>
 
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                     Enclosure rating
                   </td>
-                  <td colSpan="5" className="border-black  p-2 border text-black">
+                  <td colSpan="5" className="border-black  p-2 border text-black dark:text-white">
                     IP 54
                   </td>
                 </tr>
 
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="1" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="1" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                      Temperature range
                   </td>
-                  <td colSpan="5" className="border-black  p-2 border text-black">
+                  <td colSpan="5" className="border-black  p-2 border text-black dark:text-white">
                     	−30 to +55 °C
                   </td>
                 </tr>
 
-                <tr className="bg-gray-300 font-bold">
-                  <td colSpan="" className="border-r border-black border text-black p-2 ">
+                <tr>
+                  <td colSpan="" className="border-r border-black border text-black dark:text-blue-500 p-2 ">
                      Weight
                   </td>
-                  <td colSpan="2" className="border-black  p-2 border text-black">
+                  <td colSpan="2" className="border-black  p-2 border text-black dark:text-white">
                     	40 kg
                   </td>
-                  <td colSpan="4" className="border-black  p-2 border text-black">
+                  <td colSpan="4" className="border-black  p-2 border text-black dark:text-white">
                     	44 kg
                   </td>
                 </tr>
@@ -170,26 +178,40 @@ const ProductLayout = ({ title, subtitle, description, features, specs, sidebarI
 
           {/* Sidebar */}
           <aside className="lg:col-span-1 space-y-8">
-             <div className="bg-gray-300 p-4 border border-black  border-r mb-6">
-            <h3 className="text-xl font-semibold text-black mb-4 border-b pb-1">More By MAGNETIC</h3>
-            <ul className="space-y-4 text-gray-800 font-medium">
+             <div className="bg-gray-300 dark:bg-[#1e1e22] p-6 rounded shadow-sm border border-gray-400 dark:border-gray-800 transition-colors duration-300">
+            <h3 className="font-bold text-black dark:text-blue-400 text-x mb-4 border-b border-black dark:border-gray-700 pb-2 transition-colors">
+                More By MAGNETIC
+            </h3>
+            <ul className="space-y-4 text-gray-700 dark:text-gray-300">
               <NavLink to="/our-products/onity/directkey-with-serene" className='block'>
-                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>Onity DirectKey with Serene</li>
+                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>
+                  Onity DirectKey with Serene
+                </li>
               </NavLink>
               <NavLink to="/our-products/detnov/addressable-sounder" className='block'>
-                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>MAD-401 and MAD-402 Series Modules</li>
+                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>
+                  MAD-401 and MAD-402 Series Modules
+                </li>
               </NavLink>
               <NavLink to="/our-products/acti/bay-raid-backmount-standalone" className='block'>
-                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>INR 415 256-Channel RAID Standalone</li>
+                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>
+                  INR 415 256-Channel RAID Standalone
+                </li>
               </NavLink>
               <NavLink to="/our-products/acti/channel-tower-strandalone" className='block'>
-                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>GNR 340 100-Channel Tower NVR</li>
+                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>
+                  GNR 340 100-Channel Tower NVR
+                </li>
               </NavLink>
               <NavLink to="/our-products/acti/bay-raid-backmount-standalone" className='block'>
-                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>INR 415 256-Channel RAID Standalone</li>
+                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>
+                  INR 415 256-Channel RAID Standalone
+                </li>
               </NavLink>
               <NavLink to="/our-products/acti/channel-tower-strandalone" className='block'>
-                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>GNR 340 100-Channel Tower NVR</li>
+                <li className='cursor-pointer hover:text-[#ff5f31] transition-colors break-words'>
+                  GNR 340 100-Channel Tower NVR
+                </li>
               </NavLink>
             </ul>
           </div>
@@ -210,7 +232,7 @@ const ProductLayout = ({ title, subtitle, description, features, specs, sidebarI
 
                 <NavLink 
                   to="/contacts" 
-                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-6 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
+                  className="inline-block w-full rounded-xl bg-[#0f3e90] px-2 py-3 text-center text-sm font-semibold tracking-wider text-white transition-colors hover:bg-[#ff5f31] sm:w-auto"
                 >
                   CONTACT US TODAY
                 </NavLink>
@@ -229,7 +251,7 @@ const ProductLayout = ({ title, subtitle, description, features, specs, sidebarI
 // Example Usage for the Hirsch M64 Controller
 const AccessProL = () => {
   const data = {
-    title: "Access Pro-L/ Pro-H",
+    title: "Access Pro-L / Pro-H",
     subtitle: "A high-security parking control with optional boom skirts designed for car parks.",
     description: "At the entrances of companies, building sites, port facilities and other secured areas – the Access Pro-H from Magnetic is the ideal solution in all cases where traffic control is necessary and pedestrian access must also be reliably prevented. A boom skirt and climb-over prevention effectively stop intruders climbing over or crawling under the barrier. With their low impact forces, these barriers are also approved for locations where the movement of people can be expected (when the stipulated safety equipment is installed).",
     features: [

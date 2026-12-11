@@ -1033,8 +1033,15 @@ const App = () => {
             <Route path="/our-products/magnetic/mpw-swing-gates" element={<SwingGates/>} />
             <Route path="/our-products/magnetic/retractable-gates" element={<RetractableGates/>} />
             <Route path="/our-products/magnetic/pedestrian-passageway-with-wing-gates" element={<MWingPedestrian/>} />
-
             <Route path="/our-products/magnetic/mpt-turnstiles" element={<MPT/>} />
+
+            {/* <Route path="/our-products/magnetic/access-pro-h" element={<Access/>} /> */}
+            {/* <Route path="/our-products/magnetic/terminal-mxl" element={<Access/>} /> */}
+            {/* <Route path="/our-products/magnetic/mps-wing-gate" element={<Access/>} /> */}
+            {/* <Route path="/our-products/magnetic/mph-wing-gate" element={<Access/>} /> */}
+            {/* <Route path="/our-products/magnetic/mpg-swing-gate" element={<Access/>} /> */}
+            {/* <Route path="/our-products/magnetic/mpb-high-turnstile" element={<Access/>} /> */}
+            
 
             {/* Leda Product Details Route */}
             <Route path="/our-products/leda/urban-square-light" element={<UrbanSquare/>} />
